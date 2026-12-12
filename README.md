@@ -96,7 +96,7 @@
 部分职业代码引用
 <br><br>
 
-<a href="https://github.com/Team-YuTeam/YuEzTools"><img src="./Images/YuEzTools.png" width="230"></a>
+<a href="https://github.com/Team-YuTeam/YuEzTools"><img src="./Images/YuEzTools.png" width="100"></a>
 <br>
 部分UI & 车队姬 代码引用
 
