@@ -40,7 +40,6 @@
 | 悠悠球 |  猎人 |  |  |
 | 送葬者 | 正义的赌怪 |  |  |
 | | 老兵 | | | |
-| | 被害妄想症 | | | |
 
 # 下载
 | Among Us - 版本| 模组版本 | 链接 |
@@ -97,7 +96,7 @@
 部分职业代码引用
 <br><br>
 
-<a href="https://github.com/Team-YuTeam/YuEzTools"><img src="./Images/YuEzTools.png" width="530"></a>
+<a href="https://github.com/Team-YuTeam/YuEzTools"><img src="./Images/YuEzTools.png" width="230"></a>
 <br>
 部分UI & 车队姬 代码引用
 
